@@ -1,0 +1,8 @@
+{
+  "name": "pamet-socal-usa-website",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/blob": "^3.0.1"
+  }
+}
